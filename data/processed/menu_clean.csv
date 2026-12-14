@@ -1,0 +1,143 @@
+menu_index,menu_id,kategori,nama_menu,harga_normal,harga_ice,waktu_persiapan,tipe_item,metode_masak,stasiun,kompleksitas,pre_prep,keterangan
+0,menu.0,Burger & Steak,Black Burger Beef,27000.0,,17.0,Makanan,Bakar/Panggang,Panggangan,3,Tidak,
+1,menu.1,Burger & Steak,Black Burger Chicken,23000.0,,17.0,Makanan,Bakar/Panggang,Panggangan,3,Tidak,
+2,menu.2,Burger & Steak,Chicken Steak,27000.0,,17.0,Makanan,Bakar/Panggang,Panggangan,3,Tidak,
+3,menu.3,Burger & Steak,Crispy Chicken Steak,27000.0,,17.0,Makanan,Goreng,Fryer,3,Tidak,
+4,menu.4,Burger & Steak,Fish and Chips,25000.0,,17.0,Makanan,Goreng,Fryer,3,Tidak,
+5,menu.5,Camilan,Tahu Crispy,15000.0,,7.0,Makanan,Goreng,Fryer,2,Ya,
+6,menu.6,Camilan,Jamur Crispy,15000.0,,7.0,Makanan,Goreng,Fryer,1,Ya,
+7,menu.7,Camilan,Singkong Keju,15000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+8,menu.8,Camilan,Cireng,15000.0,,6.0,Makanan,Goreng,Fryer,1,Tidak,
+9,menu.9,Camilan,Pisang Goreng,15000.0,,6.0,Makanan,Goreng,Fryer,2,Ya,
+10,menu.10,Camilan,Pisang Molen,15000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+11,menu.11,Camilan,Pisang Coklat,15000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+12,menu.12,Camilan,Combro Pedas,15000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+13,menu.13,Camilan,Ceker Mercon,15000.0,,7.0,Makanan,Rebus,Kompor,2,Tidak,
+14,menu.14,Camilan,Keju Aroma,15000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+15,menu.15,Camilan,French Fries,15000.0,,6.0,Makanan,Goreng,Fryer,1,Tidak,
+16,menu.16,Camilan,Onion Ring,15000.0,,9.0,Makanan,Goreng,Fryer,3,Ya,
+17,menu.17,Camilan,Chicken Wings,15000.0,,10.0,Makanan,Goreng,Fryer,3,Ya,
+18,menu.18,Camilan,Pangsit Rebus,15000.0,,6.0,Makanan,Rebus,Kompor,1,Tidak,
+19,menu.19,Camilan,Pangsit Goreng,15000.0,,7.0,Makanan,Goreng,Fryer,1,Tidak,
+20,menu.20,Camilan,Pangsit Chili Oil,15000.0,,5.0,Makanan,Rebus,Kompor,1,Tidak,
+21,menu.21,Camilan,Pastel,20000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+22,menu.22,Camilan,Kebab Mini,20000.0,,7.0,Makanan,Bakar/Panggang,Panggangan,1,Tidak,
+23,menu.23,Camilan,Risoles,20000.0,,5.0,Makanan,Goreng,Fryer,1,Tidak,
+24,menu.24,Camilan,Messy Fries,20000.0,,7.0,Makanan,Goreng,Fryer,2,Tidak,
+25,menu.25,Camilan,Sampler,25000.0,,10.0,Makanan,Goreng,Fryer,3,Ya,
+26,menu.26,Coffee,Espresso,13000.0,,2.0,Minuman,Espresso,Mesin Kopi,1,Tidak,
+27,menu.27,Coffee,Double Espresso,15000.0,,2.0,Minuman,Espresso,Mesin Kopi,1,Tidak,
+28,menu.28,Coffee,Americano,13000.0,15000.0,2.0,Minuman,Espresso,Mesin Kopi,1,Tidak,
+29,menu.29,Coffee,Cappucino,15000.0,17000.0,4.0,Minuman,Espresso,Mesin Kopi,1,Tidak,
+30,menu.30,Coffee,Coffee Latte,15000.0,17000.0,4.0,Minuman,Espresso,Mesin Kopi,1,Tidak,
+31,menu.31,Coffee,Vietnam Coffee,15000.0,,4.0,Minuman,Seduh,Bar,2,Tidak,
+32,menu.32,Coffee,Kopi Seduh V60,15000.0,,4.0,Minuman,Seduh,Bar,3,Tidak,
+33,menu.33,Coffee,Kopi Tubruk,15000.0,,4.0,Minuman,Seduh,Bar,3,Tidak,
+34,menu.34,Coffee,Es Kopi Susu Butterscotch,18000.0,,4.0,Minuman,Campur,Bar,1,Tidak,
+35,menu.35,Coffee,Es Kopi Susu Karamel,18000.0,,4.0,Minuman,Campur,Bar,1,Tidak,
+36,menu.36,Coffee,Es Kopi Susu Gula Aren,18000.0,,4.0,Minuman,Campur,Bar,1,Tidak,
+37,menu.37,Coffee,Es Kopi Susu Matcha,18000.0,,4.0,Minuman,Campur,Bar,1,Tidak,
+38,menu.38,Coffee,Es Kopi Susu Coconut,18000.0,,4.0,Minuman,Campur,Bar,1,Tidak,
+39,menu.39,Ice Blend,Bubblegum,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+40,menu.40,Ice Blend,Caramel Machiato,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+41,menu.41,Ice Blend,Chocolate,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+42,menu.42,Ice Blend,Greentea,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+43,menu.43,Ice Blend,Redvelvet,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+44,menu.44,Ice Blend,Strawberry Milk,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+45,menu.45,Ice Blend,Taro,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+46,menu.46,Ice Blend,Vanilla,15000.0,,3.0,Minuman,Blender,Blender,1,Tidak,
+47,menu.47,Jus Buah,Mangga,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+48,menu.48,Jus Buah,Jambu Merah,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+49,menu.49,Jus Buah,Jeruk,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+50,menu.50,Jus Buah,Nanas,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+51,menu.51,Jus Buah,Stroberi,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+52,menu.52,Jus Buah,Sirsak,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+53,menu.53,Jus Buah,Semangka,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+54,menu.54,Jus Buah,Naga,15000.0,,4.0,Minuman,Blender,Blender,1,Tidak,
+55,menu.55,Lainnya,Lemon Chia,14000.0,15000.0,4.0,Minuman,Campur,Bar,2,Tidak,
+56,menu.56,Lainnya,Chocolate,14000.0,15000.0,4.0,Minuman,Campur,Bar,1,Tidak,
+57,menu.57,Lainnya,Green Tea,14000.0,15000.0,4.0,Minuman,Campur,Bar,1,Tidak,
+58,menu.58,Lainnya,Thai Tea,14000.0,15000.0,4.0,Minuman,Seduh,Bar,1,Tidak,
+59,menu.59,Lainnya,Es Timun Serut,,15000.0,5.0,Minuman,Campur,Bar,3,Tidak,Hanya Ice
+60,menu.60,Lainnya,Rising Purple Tea,17000.0,,4.0,Minuman,Seduh,Bar,1,Tidak,Hanya Hot
+61,menu.61,Lainnya,Wedang Uwuh,12000.0,,5.0,Minuman,Seduh,Bar,3,Tidak,
+62,menu.62,Lainnya,Air Mineral 600ml,6000.0,,1.0,Minuman,Tanpa proses,-,1,Tidak,
+63,menu.63,Lainnya,Air Mineral 330ml,4000.0,,1.0,Minuman,Tanpa proses,-,1,Tidak,
+64,menu.64,Menu Paket,OBOX 1,25000.0,,11.0,Paket,Campuran,Beberapa,2,Tidak,Katsu + es teh manis
+65,menu.65,Menu Paket,OBOX 2,22000.0,,16.0,Paket,Campuran,Beberapa,2,Tidak,Nasi goreng + es teh manis
+66,menu.66,Menu Paket,OBOX 3 (Tahu Crispy),20000.0,,8.0,Paket,Campuran,Beberapa,2,Ya,Tahu Crispy + es teh manis
+67,menu.67,Menu Paket,OBOX 3 (Jamur Crispy),20000.0,,8.0,Paket,Campuran,Beberapa,1,Ya,Jamur Crispy + es teh manis
+68,menu.68,Menu Paket,OBOX 3 (Singkong Keju),20000.0,,6.0,Paket,Campuran,Beberapa,1,Tidak,Singkong Keju + es teh manis
+69,menu.69,Menu Paket,OBOX 3 (Cireng),20000.0,,7.0,Paket,Campuran,Beberapa,1,Tidak,Cireng + es teh manis
+70,menu.70,Menu Paket,OBOX 3 (Pisang Goreng),20000.0,,7.0,Paket,Campuran,Beberapa,2,Ya,Pisang Goreng + es teh manis
+71,menu.71,Menu Paket,OBOX 3 (Pisang Molen),20000.0,,6.0,Paket,Campuran,Beberapa,1,Tidak,Pisang Molen + es teh manis
+72,menu.72,Menu Paket,OBOX 3 (Pisang Coklat),20000.0,,6.0,Paket,Campuran,Beberapa,1,Tidak,Pisang Coklat + es teh manis
+73,menu.73,Menu Paket,OBOX 3 (Combro Pedas),20000.0,,6.0,Paket,Campuran,Beberapa,1,Tidak,Combro Pedas + es teh manis
+74,menu.74,Menu Paket,OBOX 3 (Ceker Mercon),20000.0,,8.0,Paket,Campuran,Beberapa,2,Tidak,Ceker Mercon + es teh manis
+75,menu.75,Menu Paket,OBOX 3 (Keju Aroma),20000.0,,6.0,Paket,Campuran,Beberapa,1,Tidak,Keju Aroma + es teh manis
+76,menu.76,Menu Paket,OBOX 3 (French Fries),20000.0,,7.0,Paket,Campuran,Beberapa,1,Tidak,French Fries + es teh manis
+77,menu.77,Menu Paket,OBOX 3 (Onion Ring),20000.0,,10.0,Paket,Campuran,Beberapa,3,Ya,Onion Ring + es teh manis
+78,menu.78,Menu Paket,OBOX 3 (Chicken Wings),20000.0,,11.0,Paket,Campuran,Beberapa,3,Ya,Chicken Wings + es teh manis
+79,menu.79,Menu Paket,OBOX 3 (Pangsit Rebus),20000.0,,7.0,Paket,Campuran,Beberapa,1,Tidak,Pangsit Rebus + es teh manis
+80,menu.80,Menu Paket,OBOX 3 (Pangsit Goreng),20000.0,,8.0,Paket,Campuran,Beberapa,1,Tidak,Pangsit Goreng + es teh manis
+81,menu.81,Menu Paket,OBOX 3 (Pangsit Chili Oil),20000.0,,6.0,Paket,Campuran,Beberapa,1,Tidak,Pangsit Chili Oil + es teh manis
+82,menu.82,Menu Paket,Sambal 1,25000.0,,11.0,Paket,Campuran,Beberapa,2,Tidak,Ayam geprek + es teh manis
+83,menu.83,Menu Paket,Sambal 2,27000.0,,11.0,Paket,Campuran,Beberapa,2,Tidak,Ayam bakar + es teh manis
+84,menu.84,Menu Paket,BBC,28000.0,,18.0,Paket,Campuran,Beberapa,3,Tidak,Burger Chicken + es teh manis
+85,menu.85,Menu Paket,BBB,30000.0,,18.0,Paket,Campuran,Beberapa,3,Tidak,Burger Beef + es teh manis
+86,menu.86,Mie & Bihun,Mie Ayam/Yamin,15000.0,,17.0,Makanan,Rebus,Kompor,3,Tidak,
+87,menu.87,Mie & Bihun,Mie Ayam/Yamin Bakso,17000.0,,17.0,Makanan,Rebus,Kompor,3,Tidak,
+88,menu.88,Mie & Bihun,Mie Ayam/Yamin Jamur,20000.0,,17.0,Makanan,Rebus,Kompor,3,Tidak,
+89,menu.89,Mie & Bihun,Mie Jawa Rebus,20000.0,,15.0,Makanan,Rebus,Kompor,2,Tidak,
+90,menu.90,Mie & Bihun,Mie Jawa Goreng,20000.0,,17.0,Makanan,Tumis,Kompor,3,Tidak,
+91,menu.91,Mie & Bihun,Kuetiau Goreng,20000.0,,12.0,Makanan,Tumis,Kompor,1,Tidak,
+92,menu.92,Mie & Bihun,Bihun Goreng,20000.0,,17.0,Makanan,Tumis,Kompor,2,Tidak,
+93,menu.93,Mie & Bihun,Bihun Goreng Spesial,25000.0,,17.0,Makanan,Tumis,Kompor,2,Tidak,disatuin jadi bihun goreng aja
+94,menu.94,Mix Jus,Pink Fresh,17000.0,,4.0,Minuman,Blender,Blender,1,Tidak,"Nanas, semangka & lemon"
+95,menu.95,Mix Jus,Cheerful Autumn,17000.0,,4.0,Minuman,Blender,Blender,1,Tidak,"Mangga, nanas & lemon"
+96,menu.96,Mix Jus,Sunny Red,17000.0,,4.0,Minuman,Blender,Blender,1,Tidak,"Nanas, naga & lemon"
+97,menu.97,Mix Jus,Beautiful Island,17000.0,,4.0,Minuman,Blender,Blender,1,Tidak,"Nanas, tomat & lemon"
+98,menu.98,Mix Jus,Delight Sunshine,17000.0,,4.0,Minuman,Blender,Blender,1,Tidak,"Nanas, timun & lemon"
+99,menu.99,Nasi & Nasi Goreng,Nasi Ayam S. Tempong,15000.0,,10.0,Makanan,Goreng,Fryer,2,Tidak,
+100,menu.100,Nasi & Nasi Goreng,Nasi Ayam Geprek,23000.0,,10.0,Makanan,Goreng,Fryer,2,Tidak,
+101,menu.101,Nasi & Nasi Goreng,Nasi Ayam S. Matah,23000.0,,10.0,Makanan,Goreng,Fryer,2,Tidak,
+102,menu.102,Nasi & Nasi Goreng,Nasi Ayam Bakar,25000.0,,10.0,Makanan,Bakar/Panggang,Panggangan,2,Tidak,
+103,menu.103,Nasi & Nasi Goreng,Nasi Chicken Katsu,23000.0,,10.0,Makanan,Goreng,Fryer,2,Tidak,
+104,menu.104,Nasi & Nasi Goreng,Nasi Ikan Dory S. Matah,23000.0,,15.0,Makanan,Goreng,Fryer,3,Ya,
+105,menu.105,Nasi & Nasi Goreng,Nasi Pecak Nila Medan,25000.0,,13.0,Makanan,Goreng,Fryer,2,Tidak,
+106,menu.106,Nasi & Nasi Goreng,Nasi Ikan Nila Bakar,23000.0,,13.0,Makanan,Bakar/Panggang,Panggangan,2,Ya,
+107,menu.107,Nasi & Nasi Goreng,Nasi Ikan Nila Goreng,23000.0,,10.0,Makanan,Goreng,Fryer,2,Ya,
+108,menu.108,Nasi & Nasi Goreng,Nasi Pecak Lele,20000.0,,13.0,Makanan,Goreng,Fryer,2,Tidak,
+109,menu.109,Nasi & Nasi Goreng,Nasi Pecel Lele,18000.0,,10.0,Makanan,Goreng,Fryer,1,Tidak,
+110,menu.110,Nasi & Nasi Goreng,Nasi Bebek Goreng,30000.0,,10.0,Makanan,Goreng,Fryer,1,Tidak,
+111,menu.111,Nasi & Nasi Goreng,Nasi Goreng Hijau,20000.0,,15.0,Makanan,Tumis,Kompor,3,Tidak,
+112,menu.112,Nasi & Nasi Goreng,Nasi Goreng Telur,20000.0,,15.0,Makanan,Tumis,Kompor,2,Tidak,
+113,menu.113,Nasi & Nasi Goreng,Nasi Goreng Ayam,20000.0,,15.0,Makanan,Tumis,Kompor,2,Tidak,
+114,menu.114,Nasi & Nasi Goreng,Nasi Goreng Spesial,25000.0,,15.0,Makanan,Tumis,Kompor,2,Tidak,
+115,menu.115,Roti Bakar,Roti Bakar Coklat,12000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+116,menu.116,Roti Bakar,Roti Bakar Kacang,12000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+117,menu.117,Roti Bakar,Roti Bakar Keju,12000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+118,menu.118,Roti Bakar,Roti Bakar Stroberi,12000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+119,menu.119,Roti Bakar,Roti Bakar Nanas,12000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+120,menu.120,Roti Bakar,Roti Bakar Srikaya,12000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+121,menu.121,Roti Bakar,Roti Bakar 2 Rasa,15000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+122,menu.122,Roti Bakar,Roti Bakar Tuna,18000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+123,menu.123,Roti Bakar,Roti Bakar Smokebeef,18000.0,,5.0,Makanan,Bakar/Panggang,Bar,2,Tidak,
+124,menu.124,Sandwich,Sandwich Telur,20000.0,,15.0,Makanan,Bakar/Panggang,Panggangan,2,Tidak,
+125,menu.125,Sandwich,Sandwich Tuna Mayo,25000.0,,15.0,Makanan,Bakar/Panggang,Panggangan,2,Tidak,
+126,menu.126,Sandwich,Sandwich Smokebeef,25000.0,,15.0,Makanan,Bakar/Panggang,Panggangan,2,Tidak,
+127,menu.127,Sandwich,Sandwich Spesial,27000.0,,17.0,Makanan,Bakar/Panggang,Panggangan,3,Tidak,
+128,menu.128,Spaghetti,Bolognaise,25000.0,,10.0,Makanan,Tumis,Kompor,2,Tidak,
+129,menu.129,Spaghetti,Aglio e Olio Ayam,25000.0,,15.0,Makanan,Tumis,Kompor,2,Ya,
+130,menu.130,Spaghetti,Aglio e Olio Udang,25000.0,,13.0,Makanan,Tumis,Kompor,2,Tidak,
+131,menu.131,Spaghetti,Aglio e Olio Tuna,25000.0,,13.0,Makanan,Tumis,Kompor,2,Tidak,
+132,menu.132,Spaghetti,Carbonara,25000.0,,15.0,Makanan,Tumis,Kompor,2,Tidak,
+133,menu.133,Tea,Teh Manis/Tawar,5000.0,7000.0,1.0,Minuman,Seduh,Bar,1,Tidak,
+134,menu.134,Tea,Lemon Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+135,menu.135,Tea,Lychee Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+136,menu.136,Tea,Dilmah Peach Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+137,menu.137,Tea,Dilmah English Breakfast Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+138,menu.138,Tea,Dilmah Chamomile Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+139,menu.139,Tea,Dilmah Earl Grey Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+140,menu.140,Tea,Dilmah Ocha Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,
+141,menu.141,Tea,Dilmah Peppermint Tea,12000.0,13000.0,2.0,Minuman,Seduh,Bar,1,Tidak,

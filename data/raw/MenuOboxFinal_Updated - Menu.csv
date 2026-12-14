@@ -1,0 +1,153 @@
+ORANGE BOX FOOD CORNER - Daftar Menu,,,,,,,,,,,
+"Harga dalam Rupiah. Untuk item Hot/Ice: kolom 'Harga Hot / Normal' = Hot, kolom 'Harga Ice' = Ice.",,,,,,,,,,,
+,,,,,,,,,,,
+Kategori,Nama Menu,Harga Hot / Normal (Rp),Harga Ice (Rp),Waktu Persiapan (menit),Tipe Item,Metode Masak Utama,Stasiun / Alat Utama,,Kompleksitas (1-5),Perlu Pre-prep / Marinasi,Keterangan
+Burger & Steak,Black Burger Beef,"27,000",,17,Makanan,Bakar/Panggang,Panggangan,,3,Tidak,
+Burger & Steak,Black Burger Chicken,"23,000",,17,Makanan,Bakar/Panggang,Panggangan,,3,Tidak,
+Burger & Steak,Chicken Steak,"27,000",,17,Makanan,Bakar/Panggang,Panggangan,,3,Tidak,
+Burger & Steak,Crispy Chicken Steak,"27,000",,17,Makanan,Goreng,Fryer,,3,Tidak,
+Burger & Steak,Fish and Chips,"25,000",,17,Makanan,Goreng,Fryer,,3,Tidak,
+Camilan,Tahu Crispy,"15,000",,7,Makanan,Goreng,Fryer,,2,Ya,
+Camilan,Jamur Crispy,"15,000",,7,Makanan,Goreng,Fryer,,1,Ya,
+Camilan,Singkong Keju,"15,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Cireng,"15,000",,6,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Pisang Goreng,"15,000",,6,Makanan,Goreng,Fryer,,2,Ya,
+Camilan,Pisang Molen,"15,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Pisang Coklat,"15,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Combro Pedas,"15,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Ceker Mercon,"15,000",,7,Makanan,Rebus,Kompor,,2,Tidak,
+Camilan,Keju Aroma,"15,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,French Fries,"15,000",,6,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Onion Ring,"15,000",,9,Makanan,Goreng,Fryer,,3,Ya,
+Camilan,Chicken Wings,"15,000",,10,Makanan,Goreng,Fryer,,3,Ya,
+Camilan,Pangsit Rebus,"15,000",,6,Makanan,Rebus,Kompor,,1,Tidak,
+Camilan,Pangsit Goreng,"15,000",,7,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Pangsit Chili Oil,"15,000",,5,Makanan,Rebus,Kompor,,1,Tidak,
+Camilan,Pastel,"20,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Kebab Mini,"20,000",,7,Makanan,Bakar/Panggang,Panggangan,,1,Tidak,
+Camilan,Risoles,"20,000",,5,Makanan,Goreng,Fryer,,1,Tidak,
+Camilan,Messy Fries,"20,000",,7,Makanan,Goreng,Fryer,,2,Tidak,
+Camilan,Sampler,"25,000",,10,Makanan,Goreng,Fryer,,3,Ya,
+Coffee,Espresso,"13,000",,2,Minuman,Espresso,Mesin Kopi,,1,Tidak,
+Coffee,Double Espresso,"15,000",,2,Minuman,Espresso,Mesin Kopi,,1,Tidak,
+Coffee,Americano,"13,000","15,000",2,Minuman,Espresso,Mesin Kopi,,1,Tidak,
+Coffee,Cappucino,"15,000","17,000",4,Minuman,Espresso,Mesin Kopi,,1,Tidak,
+Coffee,Coffee Latte,"15,000","17,000",4,Minuman,Espresso,Mesin Kopi,,1,Tidak,
+Coffee,Vietnam Coffee,"15,000",,4,Minuman,Seduh,Bar,,2,Tidak,
+Coffee,Kopi Seduh V60,"15,000",,4,Minuman,Seduh,Bar,,3,Tidak,
+Coffee,Kopi Tubruk,"15,000",,4,Minuman,Seduh,Bar,,3,Tidak,
+Coffee,Es Kopi Susu Butterscotch,"18,000",,4,Minuman,Campur,Bar,,1,Tidak,
+Coffee,Es Kopi Susu Karamel,"18,000",,4,Minuman,Campur,Bar,,1,Tidak,
+Coffee,Es Kopi Susu Gula Aren,"18,000",,4,Minuman,Campur,Bar,,1,Tidak,
+Coffee,Es Kopi Susu Matcha,"18,000",,4,Minuman,Campur,Bar,,1,Tidak,
+Coffee,Es Kopi Susu Coconut,"18,000",,4,Minuman,Campur,Bar,,1,Tidak,
+Ice Blend,Bubblegum,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Caramel Machiato,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Chocolate,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Greentea,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Redvelvet,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Strawberry Milk,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Taro,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Ice Blend,Vanilla,"15,000",,3,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Mangga,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Jambu Merah,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Jeruk,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Nanas,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Stroberi,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Sirsak,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Semangka,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Jus Buah,Naga,"15,000",,4,Minuman,Blender,Blender,,1,Tidak,
+Lainnya,Lemon Chia,"14,000","15,000",4,Minuman,Campur,Bar,,2,Tidak,
+Lainnya,Chocolate,"14,000","15,000",4,Minuman,Campur,Bar,,1,Tidak,
+Lainnya,Green Tea,"14,000","15,000",4,Minuman,Campur,Bar,,1,Tidak,
+Lainnya,Thai Tea,"14,000","15,000",4,Minuman,Seduh,Bar,,1,Tidak,
+Lainnya,Es Timun Serut,,"15,000",5,Minuman,Campur,Bar,,3,Tidak,Hanya Ice
+Lainnya,Rising Purple Tea,"17,000",,4,Minuman,Seduh,Bar,,1,Tidak,Hanya Hot
+Lainnya,Wedang Uwuh,"12,000",,5,Minuman,Seduh,Bar,,3,Tidak,
+Lainnya,Air Mineral 600ml,"6,000",,1,Minuman,Tanpa proses,-,,1,Tidak,
+Lainnya,Air Mineral 330ml,"4,000",,1,Minuman,Tanpa proses,-,,1,Tidak,
+Menu Paket,OBOX 1,"25,000",,11,Paket,Campuran,Beberapa,,2,Tidak,Katsu + es teh manis
+Menu Paket,OBOX 2,"22,000",,16,Paket,Campuran,Beberapa,,2,Tidak,Nasi goreng + es teh manis
+Menu Paket,OBOX 3 (Tahu Crispy),"20,000",,8,Paket,Campuran,Beberapa,,2,Ya,Tahu Crispy + es teh manis
+Menu Paket,OBOX 3 (Jamur Crispy),"20,000",,8,Paket,Campuran,Beberapa,,1,Ya,Jamur Crispy + es teh manis
+Menu Paket,OBOX 3 (Singkong Keju),"20,000",,6,Paket,Campuran,Beberapa,,1,Tidak,Singkong Keju + es teh manis
+Menu Paket,OBOX 3 (Cireng),"20,000",,7,Paket,Campuran,Beberapa,,1,Tidak,Cireng + es teh manis
+Menu Paket,OBOX 3 (Pisang Goreng),"20,000",,7,Paket,Campuran,Beberapa,,2,Ya,Pisang Goreng + es teh manis
+Menu Paket,OBOX 3 (Pisang Molen),"20,000",,6,Paket,Campuran,Beberapa,,1,Tidak,Pisang Molen + es teh manis
+Menu Paket,OBOX 3 (Pisang Coklat),"20,000",,6,Paket,Campuran,Beberapa,,1,Tidak,Pisang Coklat + es teh manis
+Menu Paket,OBOX 3 (Combro Pedas),"20,000",,6,Paket,Campuran,Beberapa,,1,Tidak,Combro Pedas + es teh manis
+Menu Paket,OBOX 3 (Ceker Mercon),"20,000",,8,Paket,Campuran,Beberapa,,2,Tidak,Ceker Mercon + es teh manis
+Menu Paket,OBOX 3 (Keju Aroma),"20,000",,6,Paket,Campuran,Beberapa,,1,Tidak,Keju Aroma + es teh manis
+Menu Paket,OBOX 3 (French Fries),"20,000",,7,Paket,Campuran,Beberapa,,1,Tidak,French Fries + es teh manis
+Menu Paket,OBOX 3 (Onion Ring),"20,000",,10,Paket,Campuran,Beberapa,,3,Ya,Onion Ring + es teh manis
+Menu Paket,OBOX 3 (Chicken Wings),"20,000",,11,Paket,Campuran,Beberapa,,3,Ya,Chicken Wings + es teh manis
+Menu Paket,OBOX 3 (Pangsit Rebus),"20,000",,7,Paket,Campuran,Beberapa,,1,Tidak,Pangsit Rebus + es teh manis
+Menu Paket,OBOX 3 (Pangsit Goreng),"20,000",,8,Paket,Campuran,Beberapa,,1,Tidak,Pangsit Goreng + es teh manis
+Menu Paket,OBOX 3 (Pangsit Chili Oil),"20,000",,6,Paket,Campuran,Beberapa,,1,Tidak,Pangsit Chili Oil + es teh manis
+Menu Paket,Sambal 1,"25,000",,11,Paket,Campuran,Beberapa,,2,Tidak,Ayam geprek + es teh manis
+Menu Paket,Sambal 2,"27,000",,11,Paket,Campuran,Beberapa,,2,Tidak,Ayam bakar + es teh manis
+Menu Paket,BBC,"28,000",,18,Paket,Campuran,Beberapa,,3,Tidak,Burger Chicken + es teh manis
+Menu Paket,BBB,"30,000",,18,Paket,Campuran,Beberapa,,3,Tidak,Burger Beef + es teh manis
+Mie & Bihun,Mie Ayam/Yamin,"15,000",,17,Makanan,Rebus,Kompor,,3,Tidak,
+Mie & Bihun,Mie Ayam/Yamin Bakso,"17,000",,17,Makanan,Rebus,Kompor,,3,Tidak,
+Mie & Bihun,Mie Ayam/Yamin Jamur,"20,000",,17,Makanan,Rebus,Kompor,,3,Tidak,
+Mie & Bihun,Mie Jawa Rebus,"20,000",,15,Makanan,Rebus,Kompor,,2,Tidak,
+Mie & Bihun,Mie Jawa Goreng,"20,000",,17,Makanan,Tumis,Kompor,,3,Tidak,
+Mie & Bihun,Kuetiau Goreng,"20,000",,12,Makanan,Tumis,Kompor,,1,Tidak,
+Mie & Bihun,Bihun Goreng,"20,000",,17,Makanan,Tumis,Kompor,,2,Tidak,
+Mie & Bihun,Bihun Goreng Spesial,"25,000",,17,Makanan,Tumis,Kompor,,2,Tidak,disatuin jadi bihun goreng aja
+Mix Jus,Pink Fresh,"17,000",,4,Minuman,Blender,Blender,,1,Tidak,"Nanas, semangka & lemon"
+Mix Jus,Cheerful Autumn,"17,000",,4,Minuman,Blender,Blender,,1,Tidak,"Mangga, nanas & lemon"
+Mix Jus,Sunny Red,"17,000",,4,Minuman,Blender,Blender,,1,Tidak,"Nanas, naga & lemon"
+Mix Jus,Beautiful Island,"17,000",,4,Minuman,Blender,Blender,,1,Tidak,"Nanas, tomat & lemon"
+Mix Jus,Delight Sunshine,"17,000",,4,Minuman,Blender,Blender,,1,Tidak,"Nanas, timun & lemon"
+Nasi & Nasi Goreng,Nasi Ayam S. Tempong,"15,000",,10,Makanan,Goreng,Fryer,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Ayam Geprek,"23,000",,10,Makanan,Goreng,Fryer,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Ayam S. Matah,"23,000",,10,Makanan,Goreng,Fryer,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Ayam Bakar,"25,000",,10,Makanan,Bakar/Panggang,Panggangan,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Chicken Katsu,"23,000",,10,Makanan,Goreng,Fryer,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Ikan Dory S. Matah,"23,000",,15,Makanan,Goreng,Fryer,,3,Ya,
+Nasi & Nasi Goreng,Nasi Pecak Nila Medan,"25,000",,13,Makanan,Goreng,Fryer,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Ikan Nila Bakar,"23,000",,13,Makanan,Bakar/Panggang,Panggangan,,2,Ya,
+Nasi & Nasi Goreng,Nasi Ikan Nila Goreng,"23,000",,10,Makanan,Goreng,Fryer,,2,Ya,
+Nasi & Nasi Goreng,Nasi Pecak Lele,"20,000",,13,Makanan,Goreng,Fryer,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Pecel Lele,"18,000",,10,Makanan,Goreng,Fryer,,1,Tidak,
+Nasi & Nasi Goreng,Nasi Bebek Goreng,"30,000",,10,Makanan,Goreng,Fryer,,1,Tidak,
+Nasi & Nasi Goreng,Nasi Goreng Hijau,"20,000",,15,Makanan,Tumis,Kompor,,3,Tidak,
+Nasi & Nasi Goreng,Nasi Goreng Telur,"20,000",,15,Makanan,Tumis,Kompor,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Goreng Ayam,"20,000",,15,Makanan,Tumis,Kompor,,2,Tidak,
+Nasi & Nasi Goreng,Nasi Goreng Spesial,"25,000",,15,Makanan,Tumis,Kompor,,2,Tidak,
+Roti Bakar,Roti Bakar Coklat,"12,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Kacang,"12,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Keju,"12,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Stroberi,"12,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Nanas,"12,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Srikaya,"12,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar 2 Rasa,"15,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Tuna,"18,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Roti Bakar,Roti Bakar Smokebeef,"18,000",,5,Makanan,Bakar/Panggang,Bar,,2,Tidak,
+Sandwich,Sandwich Telur,"20,000",,15,Makanan,Bakar/Panggang,Panggangan,,2,Tidak,
+Sandwich,Sandwich Tuna Mayo,"25,000",,15,Makanan,Bakar/Panggang,Panggangan,,2,Tidak,
+Sandwich,Sandwich Smokebeef,"25,000",,15,Makanan,Bakar/Panggang,Panggangan,,2,Tidak,
+Sandwich,Sandwich Spesial,"27,000",,17,Makanan,Bakar/Panggang,Panggangan,,3,Tidak,
+Spaghetti,Bolognaise,"25,000",,10,Makanan,Tumis,Kompor,,2,Tidak,
+Spaghetti,Aglio e Olio Ayam,"25,000",,15,Makanan,Tumis,Kompor,,2,Ya,
+Spaghetti,Aglio e Olio Udang,"25,000",,13,Makanan,Tumis,Kompor,,2,Tidak,
+Spaghetti,Aglio e Olio Tuna,"25,000",,13,Makanan,Tumis,Kompor,,2,Tidak,
+Spaghetti,Carbonara,"25,000",,15,Makanan,Tumis,Kompor,,2,Tidak,
+Tea,Teh Manis/Tawar,"5,000","7,000",1,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Lemon Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Lychee Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Dilmah Peach Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Dilmah English Breakfast Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Dilmah Chamomile Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Dilmah Earl Grey Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Dilmah Ocha Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+Tea,Dilmah Peppermint Tea,"12,000","13,000",2,Minuman,Seduh,Bar,,1,Tidak,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,Penjelasan Kompleksitas = semakin tinggi semakin kecil kesempatan chef untuk memasak hal yang lain (misal kalau masak menu A harus sampai selesai jadi tidak bisa dipararelkan dengan menu B )(berlaku juga untuk bar),,,,,,,,,,

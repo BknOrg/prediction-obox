@@ -1,0 +1,70 @@
+{
+  "dataset": "/home/bknorg/Repos/time-preparation-prediction/data/processed/synthetic_orders.csv",
+  "total_rows": 2000,
+  "train_rows_after_outlier_filter": 1491,
+  "test_rows": 400,
+  "outlier_filter": {
+    "rows_before": 1600,
+    "rows_after": 1491,
+    "removed": 109,
+    "lower_bound": 1.0,
+    "upper_bound": 42.75
+  },
+  "features": [
+    "total_items",
+    "n_makanan",
+    "n_minuman",
+    "n_paket",
+    "sum_base_time",
+    "max_base_time",
+    "max_station_time",
+    "avg_complexity",
+    "max_complexity",
+    "high_complexity_count",
+    "unique_stations",
+    "preprep_count",
+    "n_stasiun_fryer",
+    "n_stasiun_kompor",
+    "n_stasiun_panggangan",
+    "n_stasiun_bar",
+    "n_stasiun_blender",
+    "n_stasiun_mesin_kopi",
+    "n_stasiun_beberapa",
+    "n_metode_goreng",
+    "n_metode_tumis",
+    "n_metode_bakar",
+    "n_metode_rebus",
+    "n_metode_espresso",
+    "n_metode_blender",
+    "n_metode_seduh",
+    "n_metode_campur",
+    "order_hour",
+    "current_queue",
+    "has_preprep",
+    "is_peak_hour"
+  ],
+  "best_model": "Ridge Regression",
+  "comparison": [
+    {
+      "model": "Ridge Regression",
+      "cv_mae": 1.622,
+      "test_mae": 1.607,
+      "test_rmse": 2.03,
+      "test_r2": 0.977
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_mae": 1.726,
+      "test_mae": 2.489,
+      "test_rmse": 5.016,
+      "test_r2": 0.8594
+    },
+    {
+      "model": "Random Forest",
+      "cv_mae": 1.841,
+      "test_mae": 2.679,
+      "test_rmse": 5.365,
+      "test_r2": 0.8391
+    }
+  ]
+}

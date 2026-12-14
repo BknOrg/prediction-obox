@@ -1,0 +1,220 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "7f489c79-1155-4972-b88a-fddaf8a64810",
+      "code_hash": "1da96248dd732b1ffd4bdde6c4e935a6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "0d368e9a-a68e-49c3-b95b-a1b2e9510974",
+      "code_hash": "2a7d79822517057a4952d92132069e6f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"uji-semua-endpoint-fastapi-orangebox-ai-service\">Uji Semua Endpoint FastAPI (OrangeBox AI Service)</h1>\n<span class=\"paragraph\">Pastikan server berjalan terlebih dahulu di terminal dengan perintah:\n<div class=\"language-bash codehilite\"><pre><span></span><code>uv<span class=\"w\"> </span>run<span class=\"w\"> </span>server\n</code></pre></div></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "92c0e796a14f636c2ce369d4919e8cb1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"1-get-root\">1. <code>GET /</code> \u2014 Root</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "80b1456064226acba5a232d80626955b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"service\": \"OrangeBox AI Service\", \"status\": \"ok\", \"docs\": \"/docs\"}"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "GET / -> status: 200\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "930897af-04ec-411b-9f2b-a95586d22d37",
+      "code_hash": "d503f702661ab075d18b94f806c1a3d8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"2-get-health-health-check\">2. <code>GET /health</code> \u2014 Health Check</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "e35ef0cd6f52d70d05fd96ae5c578f0e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"status\": \"healthy\", \"model_used\": \"Ridge\", \"total_menus\": 142, \"gemini_configured\": false}"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "GET /health -> status: 200\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "0ef08c28999dba97a6720b6f8ee57b01",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"3-get-menus-daftar-menu-semua-filter\">3. <code>GET /menus</code> \u2014 Daftar Menu (Semua &amp; Filter)</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "7e468a15-38dc-432e-96e9-2980b965afaa",
+      "code_hash": "b12efbd145b9e3d28d2922c5d34d4366",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='7e468a15-38dc-432e-96e9-2980b965afaa-0' random-id='164ce797-04fc-c171-779c-c15465da9279'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;menu_index&#92;&quot;:0,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.0&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Burger &amp; Steak&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Black Burger Beef&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Panggangan&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Bakar/Panggang&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:17.0},{&#92;&quot;menu_index&#92;&quot;:1,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.1&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Burger &amp; Steak&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Black Burger Chicken&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Panggangan&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Bakar/Panggang&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:17.0},{&#92;&quot;menu_index&#92;&quot;:2,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.2&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Burger &amp; Steak&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Chicken Steak&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Panggangan&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Bakar/Panggang&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:17.0},{&#92;&quot;menu_index&#92;&quot;:3,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.3&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Burger &amp; Steak&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Crispy Chicken Steak&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:17.0},{&#92;&quot;menu_index&#92;&quot;:4,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.4&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Burger &amp; Steak&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Fish and Chips&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:17.0},{&#92;&quot;menu_index&#92;&quot;:5,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.5&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Camilan&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Tahu Crispy&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:7.0},{&#92;&quot;menu_index&#92;&quot;:6,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.6&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Camilan&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Jamur Crispy&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:7.0},{&#92;&quot;menu_index&#92;&quot;:7,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.7&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Camilan&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Singkong Keju&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:5.0},{&#92;&quot;menu_index&#92;&quot;:8,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.8&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Camilan&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Cireng&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:6.0},{&#92;&quot;menu_index&#92;&quot;:9,&#92;&quot;menu_id&#92;&quot;:&#92;&quot;menu.9&#92;&quot;,&#92;&quot;kategori&#92;&quot;:&#92;&quot;Camilan&#92;&quot;,&#92;&quot;nama_menu&#92;&quot;:&#92;&quot;Pisang Goreng&#92;&quot;,&#92;&quot;tipe_item&#92;&quot;:&#92;&quot;Makanan&#92;&quot;,&#92;&quot;stasiun&#92;&quot;:&#92;&quot;Fryer&#92;&quot;,&#92;&quot;metode_masak&#92;&quot;:&#92;&quot;Goreng&#92;&quot;,&#92;&quot;waktu_persiapan&#92;&quot;:6.0}&#93;&quot;' data-total-rows='142' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;menu_index&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;menu_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;kategori&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;nama_menu&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;tipe_item&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;stasiun&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;metode_masak&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;waktu_persiapan&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "GET /menus -> status: 200\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "eea5ffba-2313-4960-8900-286b981c1525",
+      "code_hash": "1027f4e8ecfe5cf15b250af42e44558b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"total\": 16, \"menus\": [{\"menu_index\": 99, \"menu_id\": \"menu.99\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ayam S. Tempong\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 100, \"menu_id\": \"menu.100\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ayam Geprek\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 101, \"menu_id\": \"menu.101\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ayam S. Matah\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 102, \"menu_id\": \"menu.102\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ayam Bakar\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Panggangan\", \"metode_masak\": \"Bakar/Panggang\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 103, \"menu_id\": \"menu.103\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Chicken Katsu\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 104, \"menu_id\": \"menu.104\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ikan Dory S. Matah\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:15.0\"}, {\"menu_index\": 105, \"menu_id\": \"menu.105\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Pecak Nila Medan\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:13.0\"}, {\"menu_index\": 106, \"menu_id\": \"menu.106\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ikan Nila Bakar\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Panggangan\", \"metode_masak\": \"Bakar/Panggang\", \"waktu_persiapan\": \"text/plain+float:13.0\"}, {\"menu_index\": 107, \"menu_id\": \"menu.107\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Ikan Nila Goreng\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 108, \"menu_id\": \"menu.108\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Pecak Lele\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:13.0\"}, {\"menu_index\": 109, \"menu_id\": \"menu.109\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Pecel Lele\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 110, \"menu_id\": \"menu.110\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Bebek Goreng\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Fryer\", \"metode_masak\": \"Goreng\", \"waktu_persiapan\": \"text/plain+float:10.0\"}, {\"menu_index\": 111, \"menu_id\": \"menu.111\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Goreng Hijau\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Kompor\", \"metode_masak\": \"Tumis\", \"waktu_persiapan\": \"text/plain+float:15.0\"}, {\"menu_index\": 112, \"menu_id\": \"menu.112\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Goreng Telur\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Kompor\", \"metode_masak\": \"Tumis\", \"waktu_persiapan\": \"text/plain+float:15.0\"}, {\"menu_index\": 113, \"menu_id\": \"menu.113\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Goreng Ayam\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Kompor\", \"metode_masak\": \"Tumis\", \"waktu_persiapan\": \"text/plain+float:15.0\"}, {\"menu_index\": 114, \"menu_id\": \"menu.114\", \"kategori\": \"Nasi & Nasi Goreng\", \"nama_menu\": \"Nasi Goreng Spesial\", \"tipe_item\": \"Makanan\", \"stasiun\": \"Kompor\", \"metode_masak\": \"Tumis\", \"waktu_persiapan\": \"text/plain+float:15.0\"}]}"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "GET /menus -> status: 200\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "f245dca706dd12170184993af33d1869",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"4-post-predict-prep-time-prediksi-waktu-penyiapan\">4. <code>POST /predict-prep-time</code> \u2014 Prediksi Waktu Penyiapan</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "a0782858-18a7-495c-bc0b-0533a7a18447",
+      "code_hash": "29e943c1d5b2d3e019f9ea666d21b197",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"estimated_minutes\": \"text/plain+float:45.0\", \"estimated_range\": {\"min\": 43, \"max\": 47}, \"total_items\": 10, \"matched_items\": [{\"menu_index\": 9, \"menu_id\": \"menu.9\", \"nama_menu\": \"Pisang Goreng\", \"qty\": 2}, {\"menu_index\": 15, \"menu_id\": \"menu.15\", \"nama_menu\": \"French Fries\", \"qty\": 5}, {\"menu_index\": 26, \"menu_id\": \"menu.26\", \"nama_menu\": \"Espresso\", \"qty\": 1}, {\"menu_index\": 141, \"menu_id\": \"menu.141\", \"nama_menu\": \"Dilmah Peppermint Tea\", \"qty\": 2}], \"unknown_items\": [], \"model_used\": \"Ridge\"}"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "POST /predict-prep-time -> status: 200\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "59b88e36-12b4-4525-a490-0150016d24a4",
+      "code_hash": "cc0817ea7a6335342067a5dc4ac8df60",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"5-post-parse-order-ekstraksi-pesanan-teks-bebas\">5. <code>POST /parse-order</code> \u2014 Ekstraksi Pesanan Teks Bebas</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "2ca5cd3e-3903-4bdf-99bf-54c3f2112096",
+      "code_hash": "20d26bfd990aff1095345b4e48aff116",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"table_number\": 4, \"items\": [{\"menu_index\": 112, \"menu_id\": \"menu.112\", \"nama_menu\": \"Nasi Goreng Telur\", \"qty\": 2}, {\"menu_index\": 5, \"menu_id\": \"menu.5\", \"nama_menu\": \"Tahu Crispy\", \"qty\": 1}, {\"menu_index\": 133, \"menu_id\": \"menu.133\", \"nama_menu\": \"Teh Manis/Tawar\", \"qty\": 2}], \"unmatched_text\": [], \"source\": \"fallback_rule\", \"fallback_reason\": \"GEMINI_API_KEY belum dikonfigurasi di server.\"}"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "POST /parse-order -> status: 200\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}
